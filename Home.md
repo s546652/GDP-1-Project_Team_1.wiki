@@ -1,9 +1,9 @@
 Welcome to the GDP-1-Project_Team_1 wiki!
 
-Currently we thinking to use IOS for the core.
+Currently, we are thinking of using IOS for the core.
 
-As we still figuring out the implementation, we yet to divide the work into user stories and setting up the milestones.
+As we are still figuring out the implementation, we have yet to divide the work into user stories and set up the milestones.
 
-Our current goal to get permissions for calendar and split the work among us. 
+Our current goal is to get permission for the calendar and split the work among us. 
 
-We also need to find the best possible way to make a payment.
+We also need to find the best possible way to make a payment and generate a QR code for the e-pass.
