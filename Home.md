@@ -13,3 +13,5 @@ We have written a mail for publications department regarding the access to event
 http://calendar.nwmissouri.edu/. We see that all the events information is published in the site. So, our thought is to extend the functionality by allowing the students to register for events.
 
 On 08/31/2022 we got a response from the publications department asking for more details. I replied to the mail with more details like the page information which we are trying to access and provided them with the link of it and asked if there is a chance we can have a in-person meeting.
+
+Researched on some websites on searching for a good payment gateway, which are nearly close to our requirements. Even though we have a lot of options we are still looking for the best possible payment solution. In that discussion we hit an idea to know about apple pay, as we are working on ios we thought it might help us with all the necessity.
