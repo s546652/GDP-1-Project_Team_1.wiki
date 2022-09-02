@@ -20,5 +20,7 @@ Researched on some websites on searching for a good payment gateway, which are n
 
 We started to look for a compatible database for the iOS app and for saving QR codes in the Database. Planning to use SQLite built-in database, if the schema complexity is less. Working on required tables for the data and deriving Entity-Relationships for the same. We as a team are working on the prototype of project. 
 
+In our today's discussion sir mentioned about creating project in the GitHub, so we were looking around it and trying. We are trying to update it with our tasks so that we can monitor and then cross check with professor if we are doing it correctly or not.
+
 9/2/2022
 Today we thought of doing the different views for our application. We am going to come up with different page views for the home page and would like to start our development from the UI as we are planning to do an IOS application.
