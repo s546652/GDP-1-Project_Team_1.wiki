@@ -18,7 +18,7 @@ On 08/31/2022 we got a response from the publications department asking for more
 
 Researched on some websites on searching for a good payment gateway, which are nearly close to our requirements. Even though we have a lot of options we are still looking for the best possible payment solution. In that discussion we hit an idea to know about apple pay, as we are working on IOS we thought it might help us with all the necessity. In general for payment methods, we have options like payment gateway, the third party user and apple pay. Among all these we felt using apple pay would be easy and feasible in IOS application, but we are yet to decide what application to be used 
 
-We started to look for a compatible database for the iOS app and for saving QR codes in the Database. Planning to use SQLite built-in database, if the schema complexity is less. Working on required tables for the data and deriving Entity-Relationships for the same. We as a team are working on the prototype of project. 
+We started to look for a compatible database for the iOS app and for saving QR codes in the Database. Planning to use SQLite built-in database, if the schema complexity is less. Working on required tables for the data and deriving Entity-Relationships for the same. We as a team are working on the prototype of the project. 
 
 In our today's discussion sir mentioned about creating project in the GitHub, so we were looking around it and trying. We are trying to update it with our tasks so that we can monitor and then cross check with professor if we are doing it correctly or not.
 
