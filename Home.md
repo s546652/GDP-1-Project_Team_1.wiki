@@ -12,13 +12,13 @@ We also need to find the best possible way to make a payment and generate a QR c
 We have written a mail for publications department regarding the access to events calendar.  
 http://calendar.nwmissouri.edu/. We see that all the events information is published in the site. So, our thought is to extend the functionality by allowing the students to register for events.
 
-As an alternate we are looking for ways in which we can pull the information from official calendar. One of the way is web scrapping which scraps the data from the site dynamically. And for updating it on the a periodic base we were searching for different ways.
+As an alternate we are looking for ways in which we can pull the information from official calendar. One of the way is web scrapping which scraps the data from the site dynamically. And for updating it on the a periodic base we were searching for different ways. 
 
 On 08/31/2022 we got a response from the publications department asking for more details. I replied to the mail with more details like the page information which we are trying to access and provided them with the link of it and asked if there is a chance we can have a in-person meeting.
 
 Researched on some websites on searching for a good payment gateway, which are nearly close to our requirements. Even though we have a lot of options we are still looking for the best possible payment solution. In that discussion we hit an idea to know about apple pay, as we are working on IOS we thought it might help us with all the necessity. In general for payment methods, we have options like payment gateway, the third party user and apple pay. Among all these we felt using apple pay would be easy and feasible in IOS application, but we are yet to decide what application to be used 
 
-We started to look for a compatible database for the iOS app and for saving QR codes in the Database. Planning to use SQLite built-in database, if the schema complexity is less. Working on required tables for the data and deriving Entity-Relationships for the same. We as a team are working on the prototype of the project. 
+We started to look for a compatible database for the iOS app and for saving QR codes in the Database. Planning to use SQLite built-in database, if the schema complexity is less.  Gathering more information on How to Use SQLite to Manage Data in iOS Apps and working on required tables for the data and deriving Entity-Relationships for the same. We as a team are working on the prototype of the project. 
 
 In our today's discussion sir mentioned about creating project in the GitHub, so we were looking around it and trying. We are trying to update it with our tasks so that we can monitor and then cross check with professor if we are doing it correctly or not.
 
