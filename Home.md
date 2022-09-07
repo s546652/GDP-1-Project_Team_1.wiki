@@ -14,6 +14,9 @@ http://calendar.nwmissouri.edu/. We see that all the events information is publi
 
 As an alternate we are looking for ways in which we can pull the information from official calendar. One of the way is web scrapping which scraps the data from the site dynamically. And for updating it on the a periodic base we were searching for different ways. 
 
+9/7/2022
+Had a meeting Publications team member and got to know that the calendar does not have any API. They generally login to account create events manually and publish on the required home page. 
+
 On 08/31/2022 we got a response from the publications department asking for more details. I replied to the mail with more details like the page information which we are trying to access and provided them with the link of it and asked if there is a chance we can have a in-person meeting.
 
 Researched on some websites on searching for a good payment gateway, which are nearly close to our requirements. Even though we have a lot of options we are still looking for the best possible payment solution. In that discussion we hit an idea to know about apple pay, as we are working on IOS we thought it might help us with all the necessity. In general for payment methods, we have options like payment gateway, the third party user and apple pay. Among all these we felt using apple pay would be easy and feasible in IOS application, but we are yet to decide what application to be used 
