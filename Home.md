@@ -29,3 +29,5 @@ In our today's discussion sir mentioned about creating project in the GitHub, so
 Today we thought of doing the different views for our application. We am going to come up with different page views for the home page and would like to start our development from the UI as we are planning to do an IOS application.
 
 As part of the application development we are planning to design a user flexible app as per the client requirements. For that we have decided to meet and develop a prototype which is user friendly by achieving client satisfaction.
+
+We are trying to figure out the flow of the project and also we created an abstract flow chart.
