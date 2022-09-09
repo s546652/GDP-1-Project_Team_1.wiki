@@ -30,6 +30,6 @@ Today we thought of doing the different views for our application. We am going t
 
 As part of the application development we are planning to design a user flexible app as per the client requirements. For that we have decided to meet and develop a prototype which is user friendly by achieving client satisfaction.
 
-We are trying to figure out the flow of the project and also we created an abstract flow chart.
+We are trying to figure out the flow of the project and also we created an abstract flow chart. As we were discussing our project with the client he suggested us not to use a guest table but instead use a common table named attendee.
 
 Though we have finally opted apple pay to work on, we still want to explore more about this feature. So started looking into the needful requirements for adding apple pay in our application. The very first thing we have to do is to create an our own unique merchant ID through which we can able to make the transactions successful.  
