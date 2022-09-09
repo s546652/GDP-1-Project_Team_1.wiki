@@ -36,6 +36,6 @@ Though we have finally opted apple pay to work on, we still want to explore more
 
 We have derived tables(Student table, Guest Table, Events table and Payment table) and their relationship, and we have a few changes within the tables and their ER diagrams. After the discussion, we are making Student and Guest Table one by naming Attendees, as most of the attributes in both are the same.
 
-9/9/2022
+9/7/2022
 
 Had meeting with publications department regarding calendar permissions and API. They said that they don't have any API. So, we are left with the option web scrapping. Started working on it and checking possibilities whether it is allowed or not. 
