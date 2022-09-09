@@ -34,4 +34,4 @@ We are trying to figure out the flow of the project and also we created an abstr
 
 Though we have finally opted apple pay to work on, we still want to explore more about this feature. So started looking into the needful requirements for adding apple pay in our application. The very first thing we have to do is to create an our own unique merchant ID through which we can able to make the transactions successful.
 
-We have derived tables(Student table, Guest Table, Events table and Payment table) and their relationship, and we have a few changes within the tables and their ER diagrams.
+We have derived tables(Student table, Guest Table, Events table and Payment table) and their relationship, and we have a few changes within the tables and their ER diagrams. After the discussion, we are making Student and Guest Table one by naming Attendees, as most of the attributes in both are the same.
