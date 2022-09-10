@@ -40,3 +40,5 @@ We have derived tables(Student table, Guest Table, Events table and Payment tabl
 
 Had meeting with publications department regarding calendar permissions and API. They said that they don't have any API. So, we are left with the option web scrapping. Started working on it and checking possibilities whether it is allowed or not. 
 Also, from our meeting we understood that the publications team has kind of admin logins by which they can create events and post it to the respective departments home page.
+
+Looking into the complete process of using apple pay. and figured out how to create merchant ID and other details.
