@@ -4,10 +4,10 @@
 |Name               |  SId       | Role                 |
 |-------------------|------------|----------------------|
 |Roshni Gagenapally | S546652    | UI and Functionality |
-| Madhuri           | S547043    | Database and E-pass  | 
-| Naveen            | S546960    | Payment and E-pass   | 
-| Rajitha           | S546904    | Database and Testing |
-| Sreyas            | S546761    | Functionality and UI |
+|Madhuri            | S547043    | Database and E-pass  | 
+|Naveen             | S546960    | Payment and E-pass   | 
+|Rajitha            | S546904    | Database and Testing |
+|Sreyas Mallypally  | S546761    | Functionality and UI |
 
 ##### Internal Discussion
 
