@@ -1,19 +1,21 @@
 ### Welcome to the GDP-1-Project_Team_1 wiki!
 
-####Team Details
+#### Team Details
 |Name               |  SId       | Role                 |
 |-------------------|------------|----------------------|
 |Roshni Gagenapally | S546652    | UI and Functionality |
-| Madhuri           |            | Database and QR Code | 
-| Naveen            |            | Payment and QR Code  | 
-| Rajitha           |            | Database and Testing |
+| Madhuri           | S547043    | Database and E-pass  | 
+| Naveen            | S546960    | Payment and E-pass   | 
+| Rajitha           | S546904    | Database and Testing |
 | Sreyas            | S546761    | Functionality and UI |
 
-Currently, we are thinking of using IOS for the core.
+##### Internal Discussion
 
-As we are still figuring out the implementation, we have yet to divide the work into user stories and set up the milestones.
+> Currently, we are thinking of using IOS for the core.
 
-Our current goal is to get permission for the calendar and split the work among us. 
+> As we are still figuring out the implementation, we have yet to divide the work into user stories and set up the milestones.
+
+> Our current goal is to get permission for the calendar and split the work among us. 
 
 We also need to find the best possible way to make a payment and generate a QR code for the e-pass.
 
