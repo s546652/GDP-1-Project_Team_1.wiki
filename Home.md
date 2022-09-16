@@ -1,5 +1,14 @@
 ### Welcome to the GDP-1-Project_Team_1 wiki!
 
+####Team Details
+|Name               |  SId       | Role                 |
+|-------------------|------------|----------------------|
+|Roshni Gagenapally | S546652    | UI and Functionality |
+| Madhuri           |            | Database and QR Code | 
+| Naveen            |            | Payment and QR Code  | 
+| Rajitha           |            | Database and Testing |
+| Sreyas            | S546761    | Functionality and UI |
+
 Currently, we are thinking of using IOS for the core.
 
 As we are still figuring out the implementation, we have yet to divide the work into user stories and set up the milestones.
