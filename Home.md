@@ -63,7 +63,7 @@ Looking into the complete process of using apple pay. and figured out how to cre
 
 We got some incites from the client meeting we had. We demonstrated the prototype and then discussed about web scraping for fetching the data from the website.
 
-####  09/14/2022
+##### 09/14/2022
 
 Researched on web scraping using swift so that we can maintain everything in on place. Used NSURL to do web scrapping, as a result I got the entire data embedded  with html tags. Since we have the href for the event details and extra information on the page, I am looking ways to implement it.
 
