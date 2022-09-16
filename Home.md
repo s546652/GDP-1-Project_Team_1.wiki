@@ -1,6 +1,6 @@
-### Welcome to the GDP-1-Project_Team_1 wiki!
+## Welcome to the GDP-1-Project_Team_1 wiki!
 
-#### Team Details
+### Team Details
 |Name               |  SId       | Role                 |
 |-------------------|------------|----------------------|
 |Roshni Gagenapally | S546652    | UI and Functionality |
@@ -9,7 +9,7 @@
 |Rajitha            | S546904    | Database and Testing |
 |Sreyas Mallypally  | S546761    | Functionality and UI |
 
-##### Internal Discussion
+#### Internal Discussion
 
 > Currently, we are thinking of using IOS for the core.
 
@@ -17,18 +17,22 @@
 
 > Our current goal is to get permission for the calendar and split the work among us. 
 
-We also need to find the best possible way to make a payment and generate a QR code for the e-pass.
+> We also need to find the best possible way to make a payment and generate a QR code for the e-pass.
 
-8/29/2022
+##### 8/29/2022
+
 We have written a mail for publications department regarding the access to events calendar.  
 http://calendar.nwmissouri.edu/. We see that all the events information is published in the site. So, our thought is to extend the functionality by allowing the students to register for events.
 
 As an alternate we are looking for ways in which we can pull the information from official calendar. One of the way is web scrapping which scraps the data from the site dynamically. And for updating it on the a periodic base we were searching for different ways. 
 
-9/7/2022
+##### 9/7/2022
+
 Had a meeting Publications team member and got to know that the calendar does not have any API. They generally login to account create events manually and publish on the required home page. 
 
-On 08/31/2022 we got a response from the publications department asking for more details. I replied to the mail with more details like the page information which we are trying to access and provided them with the link of it and asked if there is a chance we can have a in-person meeting.
+##### 08/31/2022 
+
+we got a response from the publications department asking for more details. I replied to the mail with more details like the page information which we are trying to access and provided them with the link of it and asked if there is a chance we can have a in-person meeting.
 
 Researched on some websites on searching for a good payment gateway, which are nearly close to our requirements. Even though we have a lot of options we are still looking for the best possible payment solution. In that discussion we hit an idea to know about apple pay, as we are working on IOS we thought it might help us with all the necessity. In general for payment methods, we have options like payment gateway, the third party user and apple pay. Among all these we felt using apple pay would be easy and feasible in IOS application, but we are yet to decide what application to be used 
 
@@ -36,7 +40,8 @@ We started to look for a compatible database for the iOS app and for saving QR c
 
 In our today's discussion sir mentioned about creating project in the GitHub, so we were looking around it and trying. We are trying to update it with our tasks so that we can monitor and then cross check with professor if we are doing it correctly or not.
 
-9/2/2022
+##### 9/2/2022
+
 Today we thought of doing the different views for our application. We am going to come up with different page views for the home page and would like to start our development from the UI as we are planning to do an IOS application.
 
 As part of the application development we are planning to design a user flexible app as per the client requirements. For that we have decided to meet and develop a prototype which is user friendly by achieving client satisfaction.
@@ -47,9 +52,13 @@ Though we have finally opted apple pay to work on, we still want to explore more
 
 We have derived tables(Student table, Guest Table, Events table and Payment table) and their relationship, and we have a few changes within the tables and their ER diagrams. After the discussion, we are making Student and Guest Table one by naming Attendees, as most of the attributes in both are the same.
 
-9/7/2022
+##### 9/7/2022
 
 Had meeting with publications department regarding calendar permissions and API. They said that they don't have any API. So, we are left with the option web scrapping. Started working on it and checking possibilities whether it is allowed or not. 
 Also, from our meeting we understood that the publications team has kind of admin logins by which they can create events and post it to the respective departments home page.
 
 Looking into the complete process of using apple pay. and figured out how to create merchant ID and other details.
+
+##### 09/12/2022
+
+We got some incites from the client meeting we had. We demonstrated the prototype and then discussed about web scraping for fetching the data from the website.
