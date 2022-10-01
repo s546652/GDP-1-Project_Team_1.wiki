@@ -71,3 +71,8 @@ Researched on web scraping using swift so that we can maintain everything in on 
 As we thought we can implement apple pay for payment processing and started working on it, we came to know that it is just a wallet but not a payment processor. To sell online tickets we need to integrate a third party payment gateway along with apple pay if necessary. 
 
 Apple is providing an In-App purchase for processing payments for digital products, which is expecting some cut like percentage upon each payment transaction. This has become an unexpected challenging for us to continue with apple pay. So looking for a third-party payment processing gateway which is free.
+
+
+##### 09/30/2022
+
+As per the team discussion, prepared a PPT for the workshop and tried to note down all the points we learnt from the start of the project.
