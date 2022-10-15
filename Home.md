@@ -76,3 +76,8 @@ Apple is providing an In-App purchase for processing payments for digital produc
 ##### 09/30/2022
 
 As per the team discussion, prepared a PPT for the workshop and tried to note down all the points we learnt from the start of the project.Worked on presentation for workshop and got to know different technologies.
+
+
+##### 10/14/2022
+
+As per the suggestions tried ti implement apple pay, as it is asking money for a developer account we are working on the dummy payment gateway if there is any that can satisfy our payment requirements in our app.
