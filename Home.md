@@ -81,3 +81,7 @@ As per the team discussion, prepared a PPT for the workshop and tried to note do
 ##### 10/14/2022
 
 As per the suggestions tried ti implement apple pay, as it is asking money for a developer account we are working on the dummy payment gateway if there is any that can satisfy our payment requirements in our app.
+
+##### 11/04/2022
+
+As per professor guidance, we tried to connect our application with AWS-RDS and one of its supported Database. We are working on MySQL. I was able to create instance in AWS-RDS database and gave it public access, so that we can hit it from our application. Also trying to update ReadMe file. Our goals for next week are to input data directly using web scraping and then representing the fetched data in a table view in the Events List Page. On click of any event in the table we are going to navigate it to its details page along with dummy checkout functionality setup.
