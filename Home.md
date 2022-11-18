@@ -91,6 +91,6 @@ Worked on Signup and Login Page, need to do validation actions in all the pages 
 
 We were successfully in creating connection between AWS-RDS and our application, also started working on the data retrieved from the web-scraping to represent it as an table format with all the list of events.This we were preparing PPT for our mid terms presentation. Tried and succeeded in implementing shake animation to 2 text fields in the payment view controller.
 
-##### 11/11/2022
+##### 11/18/2022
 
-To make the UI better started working with new project and including all the functionalities and features implemented in previous one.
+To make the UI better started working on a new project and including all the functionalities and features implemented in the previous one. We are successful in displaying the data in table format and making CURD operations using MySQL in the local database. We tried to connect to AWS RDS but we were facing an issue: ***Packets out of order***. So have to figure out what is the database name in the instance and also with the professor's advice we are going to do research on BackForApps.
