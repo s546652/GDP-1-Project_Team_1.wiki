@@ -91,3 +91,6 @@ Worked on Signup and Login Page, need to do validation actions in all the pages 
 
 We were successfully in creating connection between AWS-RDS and our application, also started working on the data retrieved from the web-scraping to represent it as an table format with all the list of events.This we were preparing PPT for our mid terms presentation. Tried and succeeded in implementing shake animation to 2 text fields in the payment view controller.
 
+##### 11/11/2022
+
+To make the UI better started working with new project and including all the functionalities and features implemented in previous one.
