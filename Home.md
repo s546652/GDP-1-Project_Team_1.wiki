@@ -97,5 +97,5 @@ To make the UI better started working on a new project and including all the fun
 
 ##### 11/25/2022
 
-Continued to work on different page's UI and included few animations and tried to implement some features that are required. Trying to do the CRUD operations on MySQL local.Trying to find AWS-RDS.
+Continued to work on different page's UI and included few animations and tried to implement some features that are required. Trying to do the CRUD operations on MySQL local.Trying to find AWS-RDS. Figuring out the database name in the instance which we created so that we can use it in the ***connection.use***. 
 
