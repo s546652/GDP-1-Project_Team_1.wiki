@@ -94,3 +94,8 @@ We were successfully in creating connection between AWS-RDS and our application,
 ##### 11/18/2022
 
 To make the UI better started working on a new project and including all the functionalities and features implemented in the previous one. We are successful in displaying the data in table format and making CURD operations using MySQL in the local database. We tried to connect to AWS RDS but we were facing an issue: ***Packets out of order***. So have to figure out what is the database name in the instance and also with the professor's advice we are going to do research on BackForApps.
+
+##### 11/25/2022
+
+Continued to work on different page's UI and included few animations and tried to implement some features that are required.
+
