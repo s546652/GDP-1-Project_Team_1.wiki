@@ -100,4 +100,4 @@ To make the UI better started working on a new project and including all the fun
 Continued to work on different page's UI and included a few animations and tried to implement some features that are required. Trying to do the CRUD operations on MySQL locally. Trying to find AWS-RDS. Figuring out the database name in the instance that we created so that we can use it in the ***connection.use***. 
 
 ***Server Killing*** Figuring out how to do server killing for API. But since couldn't figure it out, we are researching EC2. We are researching how to use backForAPP.
-
+test
