@@ -107,3 +107,5 @@ test
 Started working on the left over implementations. Decided to use firebase for database and all the CRUD operations needs to be implemented. 
 
 Tried to work with EC2 to host and pull events data. Even though its showing free for 12 months, it charged us. So, decided to go with an alternate option.
+
+Another option to handle data is maintaining 2 servers. So, that while updating data we can kill the first server and replace it with the second server. After updating the data we can replace the server.
