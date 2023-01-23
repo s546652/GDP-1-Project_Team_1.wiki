@@ -113,3 +113,5 @@ Another option to handle data is maintaining 2 servers. So, that while updating 
 Another best way discussed among the group members and suggested by the professor is killing the server and updating data. There is no exact solution for killing localhost using python. We are looking into multithreading concept and searching ways.
 
 After creating a project EventsUp in firebase, added other members so that anyone can access the database. We are trying to implement CURD operations.
+
+Tried integrating firebase with swift and faced problems with it, working on them to fix and solve the issues.
