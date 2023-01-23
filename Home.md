@@ -101,3 +101,7 @@ Continued to work on different page's UI and included a few animations and tried
 
 ***Server Killing*** Figuring out how to do server killing for API. But since couldn't figure it out, we are researching EC2. We are researching how to use backForAPP.
 test
+
+##### 01/22/2023
+
+Started working on the left over implementations. Decided to use firebase for database and all the CRUD operations needs to be implemented. 
