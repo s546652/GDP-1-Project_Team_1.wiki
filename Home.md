@@ -111,3 +111,5 @@ Tried to work with EC2 to host and pull events data. Even though its showing fre
 Another option to handle data is maintaining 2 servers. So, that while updating data we can kill the first server and replace it with the second server. After updating the data we can replace the server.
 
 Another best way discussed among the group members and suggested by the professor is killing the server and updating data. There is no exact solution for killing localhost using python. We are looking into multithreading concept and searching ways.
+
+After creating a project EventsUp in firebase, added other members so that anyone can access the database.
