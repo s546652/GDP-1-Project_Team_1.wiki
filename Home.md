@@ -105,3 +105,5 @@ test
 ##### 01/22/2023
 
 Started working on the left over implementations. Decided to use firebase for database and all the CRUD operations needs to be implemented. 
+
+Tried to work with EC2 to host and pull events data. Even though its showing free for 12 months, it charged us. So, decided to go with an alternate option.
