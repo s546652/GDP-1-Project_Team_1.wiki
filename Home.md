@@ -115,3 +115,6 @@ Another best way discussed among the group members and suggested by the professo
 After creating a project EventsUp in firebase, added other members so that anyone can access the database. We are trying to implement CURD operations.
 
 Tried integrating firebase with swift and faced problems with it, working on them to fix and solve the issues.
+
+##### 01/27/2023
+Trying to implement bucket list in our application.
