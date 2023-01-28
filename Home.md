@@ -122,3 +122,5 @@ Trying to implement bucket list in our application. Stared working on UI to impl
 Working on pending update and delete functions and working on UI.
 
 Planned to work with PayPal implementation, if it might help us in payment transactions if necessary.
+
+As of now created PayPal link "https://paypal.me/Naveen296" to use in our project.
