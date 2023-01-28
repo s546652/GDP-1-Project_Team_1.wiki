@@ -118,3 +118,5 @@ Tried integrating firebase with swift and faced problems with it, working on the
 
 ##### 01/27/2023
 Trying to implement bucket list in our application. Stared working on UI to implement this feature.
+
+Working on pending update and delete functions and working on UI.
