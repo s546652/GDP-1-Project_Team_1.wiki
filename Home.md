@@ -120,3 +120,5 @@ Tried integrating firebase with swift and faced problems with it, working on the
 Trying to implement bucket list in our application. Stared working on UI to implement this feature.
 
 Working on pending update and delete functions and working on UI.
+
+Planned to work with PayPal implementation, if it might help us in payment transactions if necessary.
