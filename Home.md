@@ -117,4 +117,4 @@ After creating a project EventsUp in firebase, added other members so that anyon
 Tried integrating firebase with swift and faced problems with it, working on them to fix and solve the issues.
 
 ##### 01/27/2023
-Trying to implement bucket list in our application.
+Trying to implement bucket list in our application. Stared working on UI to implement this feature.
