@@ -117,7 +117,7 @@ After creating a project EventsUp in firebase, added other members so that anyon
 Tried integrating firebase with swift and faced problems with it, working on them to fix and solve the issues.
 
 ##### 01/27/2023
-Trying to implement bucket list in our application. Stared working on UI to implement this feature.
+Trying to implement bucket list in our application. Started working on UI to implement this feature.
 
 Working on pending update and delete functions and working on UI.
 
@@ -125,4 +125,6 @@ Planned to work with PayPal implementation, if it might help us in payment trans
 
 As of now created PayPal link "https://paypal.me/Naveen296" to use in our project.
 
-Watched videos on firebase and worked on it's operations for the user registration page.
+Watched videos on firebase and worked on its operations for the user registration page.
+
+Planned to work along with Naveen on new UI pages.
