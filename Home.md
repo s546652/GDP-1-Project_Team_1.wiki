@@ -128,3 +128,7 @@ As of now created PayPal link "https://paypal.me/Naveen296" to use in our projec
 Watched videos on firebase and worked on its operations for the user registration page.
 
 Planned to work along with Naveen on new UI pages.
+
+
+##### 02/03/2023
+Decided to build new pages from scratch and develop UI in every page. Required text fields and buttons in Payment Page, in home page UIImage view and buttons are added for a scroll view of images.
