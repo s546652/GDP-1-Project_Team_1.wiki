@@ -134,3 +134,7 @@ Planned to work along with Naveen on new UI pages.
 Decided to build new pages from scratch and develop UI in every page. Required text fields and buttons in Payment Page, in home page UIImage view and buttons are added for a scroll view of images.
 
 As part of UI development started working on all view controllers and required fields are also included in all the pages. The aim is to shift all the functionality to the newly developed pages.
+
+
+##### 02/10/2023
+Worked on UI development. In this I have covered adding required view controllers and added required images as background and text fields are also added in each page as required.
