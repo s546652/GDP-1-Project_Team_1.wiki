@@ -140,3 +140,4 @@ As part of UI development started working on all view controllers and required f
 Worked on UI development. In this I have covered adding required view controllers and added required images as background and text fields are also added in each page as required.
 
 Learning how to create pages and add required text fields, buttons in the pages.
+Added alert button for the login page after successful login.
