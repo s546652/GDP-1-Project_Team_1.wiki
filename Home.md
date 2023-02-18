@@ -141,3 +141,6 @@ Worked on UI development. In this I have covered adding required view controller
 
 Learning how to create pages and add required text fields, buttons in the pages.
 Added alert button for the login page after successful login.
+
+##### 02/17/2023
+Working on implementing alerts in the project wherever they are required.
