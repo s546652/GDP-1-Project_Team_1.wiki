@@ -144,3 +144,6 @@ Added alert button for the login page after successful login.
 
 ##### 02/17/2023
 Working on implementing alerts in the project wherever they are required.
+
+##### 03/24/2023
+Added new animation in signup page, added subtitle for the events in the event list page. Have to work on collection views and deletion of events from the wishlist in the next sprint.
