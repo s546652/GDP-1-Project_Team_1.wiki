@@ -147,3 +147,7 @@ Working on implementing alerts in the project wherever they are required.
 
 ##### 03/24/2023
 Added new animation in signup page, added subtitle for the events in the event list page. Have to work on collection views and deletion of events from the wishlist in the next sprint.
+
+
+##### 03/31/2023
+Have to work on Auto layout, need to fix collection views as we are experiencing some issues, implemented sounds successfully using AVAudioPlayer. Need to work more on UI.
