@@ -155,3 +155,4 @@ Have to work on Auto layout, need to fix collection views as we are experiencing
 
 ##### 04/07/2023
 Had implemented required set of code for collection views but it is not working as required. Need to work on that to finish it by next sprint.
+Auto layout is not working properly in all the pages, need to change the design and make it possible in all the pages that are involved in the project. Along with this need to work on Lottie Animations.
