@@ -151,3 +151,7 @@ Added new animation in signup page, added subtitle for the events in the event l
 
 ##### 03/31/2023
 Have to work on Auto layout, need to fix collection views as we are experiencing some issues, implemented sounds successfully using AVAudioPlayer. Need to work more on UI.
+
+
+##### 04/07/2023
+Had implemented required set of code for collection views but it is not working as required. Need to work on that to finish it by next sprint.
